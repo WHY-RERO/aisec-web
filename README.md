@@ -4,10 +4,10 @@
 
 # AISEC Web
 
-### Tanıtım ve Satış Sayfası
+### Product Landing Page
 
-[AISEC](https://github.com/WHY-RERO/aisec) uzak bağlantı uygulamasının tanıtım sayfası.
-Android telefondan iş yerindeki Windows bilgisayara bağlanmayı anlatan, tek sayfalık ve bağımlılıksız statik bir site.
+Landing page for the [AISEC](https://github.com/WHY-RERO/aisec) remote connection app.
+A single-page, dependency-free static site explaining how to connect from an Android phone to a Windows PC at work.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -17,16 +17,16 @@ Android telefondan iş yerindeki Windows bilgisayara bağlanmayı anlatan, tek s
 
 ---
 
-## ✨ Özellikler
+## ✨ Features
 
-- ⚡ Tamamen statik: derleme adımı ve harici kütüphane yok
-- 📱 Mobil öncelikli, duyarlı tasarım
-- 💬 WhatsApp iletişim butonları ve sık sorulan sorular bölümü
-- 🧩 Tüm iletişim ve satış bilgileri tek bir yapılandırma nesnesinde
+- ⚡ Fully static: no build step and no external libraries
+- 📱 Mobile-first, responsive design
+- 💬 WhatsApp contact buttons and an FAQ section
+- 🧩 All contact and sales details in a single configuration object
 
-## ⚙️ Yapılandırma
+## ⚙️ Configuration
 
-`main.js` dosyasının başındaki `CONFIG` nesnesini düzenleyin:
+Edit the `CONFIG` object at the top of `main.js`:
 
 ```js
 const CONFIG = {
@@ -39,35 +39,35 @@ const CONFIG = {
 };
 ```
 
-| Alan | Açıklama |
+| Field | Description |
 |---|---|
-| `price` | Sayfada gösterilen kurulum ücreti |
-| `whatsappNumber` | Ülke koduyla, boşluksuz numara |
-| `whatsappMessage` | WhatsApp butonunun hazır mesajı |
-| `email` | Boş bırakılırsa e-posta satırı gizlenir |
+| `price` | Setup price shown on the page |
+| `whatsappNumber` | Number with country code, no spaces |
+| `whatsappMessage` | Pre-filled message for the WhatsApp button |
+| `email` | The email line is hidden when left empty |
 
-## 🚀 Çalıştırma
+## 🚀 Running
 
-`index.html` dosyasını tarayıcıda açmanız yeterli. Yerel sunucu ile:
+Just open `index.html` in a browser, or serve it locally:
 
 ```bash
 npx serve .
 ```
 
-Yayınlamak için klasörü GitHub Pages, Netlify, Vercel veya herhangi bir statik barındırmaya yükleyin.
+To publish, upload the folder to GitHub Pages, Netlify, Vercel or any static host.
 
-## 📁 Proje Yapısı
+## 📁 Project Structure
 
 ```
-├── index.html     sayfa yapısı
-├── styles.css     tasarım
-├── main.js        yapılandırma ve etkileşimler
-└── assets/        logo ve favicon
+├── index.html     page structure
+├── styles.css     styles
+├── main.js        configuration and interactions
+└── assets/        logo and favicon
 ```
 
-## 📄 Lisans
+## 📄 License
 
-Tüm hakları saklıdır. Bu depo yalnızca inceleme ve portfolyo amacıyla yayınlanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+All rights reserved. This repository is published for viewing and portfolio purposes only. See [LICENSE](LICENSE) for details.
 
 ---
 
